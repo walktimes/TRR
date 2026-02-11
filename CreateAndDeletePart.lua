@@ -4,6 +4,6 @@ part.Position = Vector3.new(0, 10, 0)
 part.Anchored = true
 part.Parent = workspace
 
-task.wait(15)
+task.wait(20)
 
 part:Destroy()
